@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "投标文件技术方案去AI味六层检测与改写工具。仅适用于投标文件的技术方案章节（不含实施方案、商务标、公司介绍），检测并消除AI写作痕迹（词汇/模板/内容/宣讲/数据/一致六层），含6个校验脚本（check_forbidden/check_density/check_structure/check_data/check_consistency/check_cross_chapter）与docx保留格式改写（docx_rewrite.py：先出AI味清单→客户勾选→只改选中项），输出标注版或改写版报告。触发词：投标文件技术方案去AI味、标书技术方案检测、投标技术方案自查、降AI味、改得像人写的。禁止用于：非投标文件、图片/扫描件、商务标书、公司介绍、合同协议。"
+}
